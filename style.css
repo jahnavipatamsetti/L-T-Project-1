@@ -1,0 +1,105 @@
+.top-bar {
+    background: #0a1f44;
+}
+
+.dropdown-menu {
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.dropdown-item {
+    transition: 0.3s;
+}
+
+.dropdown-item:hover {
+    background-color: #0a1f44;
+    color: #fff;
+}
+.search-icon {
+    background-color: #0a1f44; /* dark blue */
+    color: #fff;
+    border: none;
+}
+.top-bar a {
+    color: #fff;          /* make icons white */
+    text-decoration: none; /* remove underline */
+}
+
+.top-bar a:hover {
+    color: #fff;          /* stay white on hover */
+}
+
+.input-group .form-control {
+    border-right: none;
+}
+
+.logo-img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    border-radius: 5px;
+}
+.dark-blue-text {
+    color: #0a1f44; /* dark blue */
+}
+.hero {
+    background: url('img2.png') center/cover no-repeat;
+    height: 500px;
+}
+
+.service-box {
+    background: #eaf1ff; /* light blue shade */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(10, 31, 68, 0.2);
+    transition: 0.3s;
+    color: #0a1f44;
+}
+
+.service-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 15px rgba(10, 31, 68, 0.3);
+}
+
+#services h3 {
+    color: #0a1f44;
+    font-weight: bold;
+}
+
+#about p {
+    text-align: justify;
+}
+
+.parallax {
+    background: #0a1f44;
+    height: 300px;
+}
+
+.footer {
+    background: #0a1f44; 
+}
+
+.footer-click {
+    cursor: pointer;
+    color: #fff; 
+    transition: 0.3s;
+}
+
+.footer-click:hover {
+    transform: scale(1.03);
+}
+
+.footer h4 {
+    color: #fff;
+    margin: 0 0 15px;
+}
+.footer p {
+    font-size: 14px;
+}
+.footer a {
+    color: #fff;         
+    text-decoration: none; 
+}
+
+.footer a:hover {
+    color: #fff;         
+}
